@@ -1,0 +1,40 @@
+study-R-programming/.gitignore
+
+--- R-Specific Files to Ignore ---
+
+History files
+
+.Rhistory
+.Rapp.history
+
+Session Data (contains workspace variables)
+
+.RData
+.Renviron
+.Rprofile
+
+Folders for compiled R packages (libraries)
+
+.Rlibs
+
+R source code versioning
+
+.Rproj.user/
+
+--- Temporary and Output Files ---
+
+Common R output files
+
+*.pdf
+*.log
+*.blg
+*.aux
+*.bbl
+*.tex.bak
+
+--- Data Files (Remove if you need to track CSV/XLSX) ---
+
+CSVs created during the workflow (e.g., daily_sales.csv)
+
+*.csv
+*.xlsx
